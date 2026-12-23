@@ -1,0 +1,7 @@
+# Bedrock KB registration on Gateway
+
+For a working example, use the [single-KB Gateway connector](../../../01-features/03-connect-your-agent-to-anything/04-fmkb-managed-kb/). It binds an owner-selected managed knowledge base to the built-in Retrieve target with scoped permissions. Both raw MCP retrieval and optional Strands Runtime hosting are covered there.
+
+The [historical notebook](https://github.com/awslabs/agentcore-samples/tree/5cca7e89f8109115766b9f7df3f0b7e98ca9eab1/03-integrations/gateway/bedrock-kb-auto-register) installed Starter Toolkit, created a Cognito/Gateway/Lambda router and used Lambda + EventBridge for KB lifecycle events. It also required a manual tool-schema synchronization step. **The replacement does not automatically discover or register newly created KBs, provide its old OAuth caller contract or retain the custom router.** Explicit registration avoids exposing a newly created knowledge base simply because it appeared in the account. For each additional KB, obtain owner approval and review its data boundary before exposing a target.
+
+If you ran the old automation, reconcile its EventBridge rule/targets, router and registration functions, IAM roles, Gateway targets, Cognito resources and test KB against the recorded account, Region and IDs. Disable the owned event rule before decommissioning; do not delete a shared KB or role by name. No resources are removed by this documentation change.

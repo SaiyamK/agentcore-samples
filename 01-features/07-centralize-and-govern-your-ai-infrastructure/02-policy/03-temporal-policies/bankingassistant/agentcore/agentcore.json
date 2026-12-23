@@ -1,0 +1,20 @@
+{
+  "name": "bankingassistant",
+  "version": 2,
+  "migratedFrom": "v1",
+  "managedBy": "CDK",
+  "tags": {
+    "agentcore:created-by": "agentcore-cli",
+    "agentcore:project-name": "bankingassistant"
+  },
+  "runtimes": [],
+  "memories": [],
+  "credentials": [],
+  "evaluators": [],
+  "onlineEvalConfigs": [],
+  "agentCoreGateways": [],
+  "policyEngines": [],
+  "configBundles": [],
+  "harnesses": [],
+  "payments": []
+}

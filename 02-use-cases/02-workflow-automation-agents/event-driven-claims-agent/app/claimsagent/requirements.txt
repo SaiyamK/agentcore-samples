@@ -1,0 +1,7 @@
+# Compatibility bounds only. Docker/deploy use pyproject.toml + uv.lock with
+# uv sync --frozen; this file is NOT a reproducible packaging fallback.
+aws-opentelemetry-distro[patch]>=0.24,<0.25
+bedrock-agentcore>=1.15.0,<2.0
+botocore[crt]>=1.43.36,<2.0
+mcp>=1.28.0,<2.0
+strands-agents>=1.44.0,<2.0

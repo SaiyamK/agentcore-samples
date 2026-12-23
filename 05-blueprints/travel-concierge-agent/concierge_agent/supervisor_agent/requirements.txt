@@ -1,0 +1,8 @@
+# Runtime only: the application uses the AgentCore Memory integration for Strands.
+# Its supported extra selects the compatible MCP transport.
+bedrock-agentcore[strands-agents]==1.27.0
+strands-agents==1.65.0
+boto3==1.44.9
+pytz==2026.6
+requests==2.34.2
+aws-opentelemetry-distro==0.24.0

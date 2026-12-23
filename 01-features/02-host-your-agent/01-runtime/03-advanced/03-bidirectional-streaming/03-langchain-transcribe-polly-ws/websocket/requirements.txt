@@ -1,0 +1,9 @@
+uvicorn[standard]>=0.34,<1
+fastapi>=0.133,<1
+langchain>=1,<2
+langchain-aws>=1,<2
+langgraph>=1,<2
+langchain-core>=1,<2
+amazon-transcribe>=0.6,<1
+requests>=2.33,<3
+boto3>=1.44.9,<2

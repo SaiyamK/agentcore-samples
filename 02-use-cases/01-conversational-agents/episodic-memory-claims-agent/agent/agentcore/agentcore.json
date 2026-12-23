@@ -1,0 +1,38 @@
+{
+  "name": "ClaimsAgent",
+  "version": 2,
+  "managedBy": "CDK",
+  "tags": {
+    "agentcore:created-by": "agentcore-cli",
+    "agentcore:project-name": "ClaimsAgent"
+  },
+  "runtimes": [
+    {
+      "name": "ClaimsAgent",
+      "build": "CodeZip",
+      "entrypoint": "main.py",
+      "codeLocation": "src/",
+      "runtimeVersion": "PYTHON_3_13",
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP",
+      "authorizerType": "CUSTOM_JWT",
+      "authorizerConfiguration": {
+        "customJwtAuthorizer": {
+          "discoveryUrl": "https://cognito-idp.REGION.amazonaws.com/COGNITO_USER_POOL_ID/.well-known/openid-configuration",
+          "allowedClients": [
+            "__COGNITO_CLIENT_ID__"
+          ]
+        }
+      }
+    }
+  ],
+  "memories": [],
+  "knowledgeBases": [],
+  "credentials": [],
+  "evaluators": [],
+  "onlineEvalConfigs": [],
+  "agentCoreGateways": [],
+  "policyEngines": [],
+  "configBundles": [],
+  "harnesses": []
+}

@@ -1,0 +1,4 @@
+uvicorn[standard]>=0.34,<1
+fastapi>=0.133,<1
+pipecat-ai[aws-nova-sonic,silero,websocket]==1.17.0
+boto3>=1.44.9,<2

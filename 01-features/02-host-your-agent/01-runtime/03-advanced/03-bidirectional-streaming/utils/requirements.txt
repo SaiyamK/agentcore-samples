@@ -1,0 +1,2 @@
+# Only the local deployment / SigV4 client tools. Use each agent's own image.
+boto3==1.44.9

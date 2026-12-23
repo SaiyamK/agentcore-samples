@@ -1,0 +1,4 @@
+# Notebook tooling only. Install the selected sample's dependencies separately
+# in its own environment; deployment CLIs and model frameworks are not shared.
+jupyterlab>=4,<5
+ipykernel>=6,<8

@@ -1,0 +1,9 @@
+# Install boto3
+botocore #Version number to be double checked
+boto3 #Version number to be double checked
+
+# Standard packages
+jupyter>=1.0.0
+notebook>=6.0.0
+requests>=2.25.0
+urllib3>=1.26.0

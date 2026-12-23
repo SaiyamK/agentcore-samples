@@ -1,0 +1,25 @@
+{
+  "name": "vpcegress",
+  "version": "0.1.0",
+  "bin": {
+    "vpcegress": "dist/bin/vpcegress.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "npm run build && node --test test/*.test.cjs",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "aws-cdk": "2.1149.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "@aws-cdk/lambda-layer-kubectl-v31": "^2.1.0",
+    "aws-cdk-lib": "2.278.0",
+    "cdk-nag": "^2.37.55",
+    "constructs": "^10.5.0"
+  }
+}
